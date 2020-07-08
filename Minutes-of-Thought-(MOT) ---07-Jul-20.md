@@ -1,12 +1,13 @@
 # Minutes of Thought (MOT)  - 07-Jul-20
 
 ## thought contributers
-- space ship captain, 
-- pilot, 
-- space launch scientist, 
-- navigation scientist, 
-- exploration scientist,
-- deep space communication scientist.
+| <img src="https://img.icons8.com/clouds/100/000000/rocket.png"/> | space ship captain, |
+|----------| ------------- |
+| <img src="https://img.icons8.com/color/48/000000/captain.png"/>  |  pilot, |
+| <img src="https://img.icons8.com/emoji/48/000000/man-scientist.png"/>  | space launch scientist, |
+| <img src="https://img.icons8.com/pastel-glyph/64/000000/space-shuttle--v1.png"/> | navigation scientist, |
+| <img src="https://img.icons8.com/pastel-glyph/64/000000/space-shuttle--v1.png"/> | exploration scientist, |
+| <img src="https://img.icons8.com/pastel-glyph/64/000000/space-shuttle--v1.png"/> | deep space communication scientist.|
 
 ## ideation stage
 
