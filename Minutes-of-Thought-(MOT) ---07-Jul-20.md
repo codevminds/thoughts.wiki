@@ -5,9 +5,9 @@
 |----------| ------------- |
 | <img src="https://img.icons8.com/color/48/000000/captain.png"/>  |  pilot, |
 | <img src="https://img.icons8.com/emoji/48/000000/man-scientist.png"/>  | space launch scientist, |
-| <img src="https://img.icons8.com/pastel-glyph/64/000000/space-shuttle--v1.png"/> | navigation scientist, |
-| <img src="https://img.icons8.com/pastel-glyph/64/000000/space-shuttle--v1.png"/> | exploration scientist, |
-| <img src="https://img.icons8.com/pastel-glyph/64/000000/space-shuttle--v1.png"/> | deep space communication scientist.|
+| <img src="https://img.icons8.com/nolan/64/space-shuttle.png"/> | navigation scientist, |
+| <img src="https://img.icons8.com/cotton/64/000000/planet--v1.png"/> | exploration scientist, |
+| <img src="https://img.icons8.com/doodle/48/000000/planet--v1.png"/> | deep space communication scientist.|
 
 ## ideation stage
 
